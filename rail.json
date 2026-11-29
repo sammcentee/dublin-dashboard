@@ -1,19 +1,19 @@
 {
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
-  "retrievedAt": "2026-11-28",
-  "feedVersion": "BEB45363-0172-4EB9-9823-0AFFCB70E039",
-  "feedStart": "20261127",
-  "feedEnd": "20271127",
-  "sourceLastModified": "Fri, 27 Nov 2026 23:17:47 GMT",
-  "sourceETag": "\"9d74c6-6614a449edcc0\"",
+  "retrievedAt": "2026-11-29",
+  "feedVersion": "5842F924-C10C-4CBE-BB47-E00860BAD55D",
+  "feedStart": "20261128",
+  "feedEnd": "20271128",
+  "sourceLastModified": "Sat, 28 Nov 2026 23:37:38 GMT",
+  "sourceETag": "\"9db4e7-6615ea9737480\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
       {
         "departure": "22:10:00",
         "arrival": "22:43:00",
-        "serviceId": "285",
+        "serviceId": "282",
         "tripId": "6072_15395",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -21,7 +21,7 @@
       {
         "departure": "22:11:00",
         "arrival": "22:46:00",
-        "serviceId": "257",
+        "serviceId": "254",
         "tripId": "6072_15385",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -29,7 +29,7 @@
       {
         "departure": "22:29:00",
         "arrival": "22:52:00",
-        "serviceId": "257",
+        "serviceId": "254",
         "tripId": "6072_17170",
         "destination": "Dublin Heuston",
         "trainCode": "A531"
@@ -37,7 +37,7 @@
       {
         "departure": "22:29:00",
         "arrival": "22:52:00",
-        "serviceId": "278",
+        "serviceId": "275",
         "tripId": "6072_17175",
         "destination": "Dublin Heuston",
         "trainCode": "A531"
@@ -45,7 +45,7 @@
       {
         "departure": "23:09:00",
         "arrival": "23:42:00",
-        "serviceId": "254",
+        "serviceId": "251",
         "tripId": "6072_15412",
         "destination": "Dublin Heuston",
         "trainCode": "P229"
@@ -53,7 +53,7 @@
       {
         "departure": "23:09:00",
         "arrival": "23:42:00",
-        "serviceId": "286",
+        "serviceId": "283",
         "tripId": "6072_15422",
         "destination": "Dublin Heuston",
         "trainCode": "P229"
@@ -61,7 +61,7 @@
       {
         "departure": "23:44:00",
         "arrival": "24:17:00",
-        "serviceId": "246",
+        "serviceId": "243",
         "tripId": "6072_15438",
         "destination": "Dublin Heuston",
         "trainCode": "P229"
@@ -71,7 +71,7 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "67",
+        "serviceId": "65",
         "tripId": "6072_15642",
         "destination": "Newbridge",
         "trainCode": "D419"
@@ -79,7 +79,7 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "256",
+        "serviceId": "253",
         "tripId": "6072_15643",
         "destination": "Newbridge",
         "trainCode": "D419"
@@ -87,27 +87,27 @@
     ]
   },
   "services": {
-    "67": {
-      "start": "20261126",
+    "65": {
+      "start": "20261127",
       "end": "20261211",
       "weekdays": "1111100",
       "exceptions": {}
     },
-    "246": {
+    "243": {
       "start": "20261205",
       "end": "20261205",
       "weekdays": "0000010",
       "exceptions": {}
     },
-    "254": {
-      "start": "20261126",
+    "251": {
+      "start": "20261127",
       "end": "20261212",
       "weekdays": "1111110",
       "exceptions": {
         "20261205": 2
       }
     },
-    "256": {
+    "253": {
       "start": "20261214",
       "end": "20270917",
       "weekdays": "1111100",
@@ -119,13 +119,13 @@
         "20270317": 2
       }
     },
-    "257": {
-      "start": "20261126",
+    "254": {
+      "start": "20261127",
       "end": "20261212",
       "weekdays": "1111110",
       "exceptions": {}
     },
-    "278": {
+    "275": {
       "start": "20261214",
       "end": "20270918",
       "weekdays": "1111110",
@@ -140,7 +140,7 @@
         "20270317": 2
       }
     },
-    "285": {
+    "282": {
       "start": "20261214",
       "end": "20270918",
       "weekdays": "1111110",
@@ -149,7 +149,7 @@
         "20261225": 2
       }
     },
-    "286": {
+    "283": {
       "start": "20261214",
       "end": "20270918",
       "weekdays": "1111110",
@@ -165,5 +165,5 @@
   },
   "validThrough": "20270918",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1795896300302
+  "checkedAt": 1795937339796
 }
