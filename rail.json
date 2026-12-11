@@ -1,19 +1,19 @@
 {
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
-  "retrievedAt": "2026-12-10",
-  "feedVersion": "C35F4979-D6F5-41F6-9CE7-60B59246DE6E",
-  "feedStart": "20261209",
-  "feedEnd": "20271209",
-  "sourceLastModified": "Wed, 09 Dec 2026 23:34:31 GMT",
-  "sourceETag": "\"98c199-6623be68f2fc0\"",
+  "retrievedAt": "2026-12-11",
+  "feedVersion": "FE90BE39-8EBB-4B42-ABD5-7D1BE0868F80",
+  "feedStart": "20261210",
+  "feedEnd": "20271210",
+  "sourceLastModified": "Thu, 10 Dec 2026 23:46:50 GMT",
+  "sourceETag": "\"99f75a-662503072ce80\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
       {
         "departure": "22:10:00",
         "arrival": "22:43:00",
-        "serviceId": "364",
+        "serviceId": "348",
         "tripId": "6099_6877",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -21,7 +21,7 @@
       {
         "departure": "22:10:00",
         "arrival": "22:43:00",
-        "serviceId": "355",
+        "serviceId": "339",
         "tripId": "6099_6878",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -29,7 +29,7 @@
       {
         "departure": "22:11:00",
         "arrival": "22:46:00",
-        "serviceId": "313",
+        "serviceId": "297",
         "tripId": "6099_6874",
         "destination": "",
         "trainCode": "P227"
@@ -37,7 +37,7 @@
       {
         "departure": "22:29:00",
         "arrival": "22:52:00",
-        "serviceId": "313",
+        "serviceId": "297",
         "tripId": "6099_7495",
         "destination": "Dublin Heuston",
         "trainCode": "A531"
@@ -45,7 +45,7 @@
       {
         "departure": "22:29:00",
         "arrival": "22:52:00",
-        "serviceId": "343",
+        "serviceId": "327",
         "tripId": "6099_7496",
         "destination": "Dublin Heuston",
         "trainCode": "A531"
@@ -53,7 +53,7 @@
       {
         "departure": "23:09:00",
         "arrival": "23:42:00",
-        "serviceId": "313",
+        "serviceId": "297",
         "tripId": "6099_6884",
         "destination": "",
         "trainCode": "P229"
@@ -61,7 +61,7 @@
       {
         "departure": "23:09:00",
         "arrival": "23:42:00",
-        "serviceId": "365",
+        "serviceId": "349",
         "tripId": "6099_6887",
         "destination": "",
         "trainCode": "P229"
@@ -79,7 +79,7 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "358",
+        "serviceId": "342",
         "tripId": "6099_7010",
         "destination": "Newbridge",
         "trainCode": "D419"
@@ -87,18 +87,10 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "293",
+        "serviceId": "278",
         "tripId": "6099_7011",
         "destination": "Newbridge",
         "trainCode": "D419"
-      },
-      {
-        "departure": "24:01:00",
-        "arrival": "24:48:00",
-        "serviceId": "109",
-        "tripId": "6099_7057",
-        "destination": "",
-        "trainCode": "B230"
       },
       {
         "departure": "24:01:00",
@@ -119,7 +111,7 @@
       {
         "departure": "24:01:00",
         "arrival": "24:48:00",
-        "serviceId": "212",
+        "serviceId": "198",
         "tripId": "6099_7062",
         "destination": "",
         "trainCode": "B230"
@@ -127,7 +119,7 @@
       {
         "departure": "24:01:00",
         "arrival": "24:48:00",
-        "serviceId": "213",
+        "serviceId": "199",
         "tripId": "6099_7063",
         "destination": "",
         "trainCode": "B230"
@@ -135,7 +127,7 @@
       {
         "departure": "24:04:00",
         "arrival": "24:49:00",
-        "serviceId": "215",
+        "serviceId": "201",
         "tripId": "6099_7064",
         "destination": "",
         "trainCode": "B230"
@@ -144,9 +136,9 @@
   },
   "services": {
     "63": {
-      "start": "20261208",
+      "start": "20261209",
       "end": "20261211",
-      "weekdays": "0111100",
+      "weekdays": "0011100",
       "exceptions": {}
     },
     "64": {
@@ -161,31 +153,25 @@
       "weekdays": "0000100",
       "exceptions": {}
     },
-    "109": {
-      "start": "20261210",
-      "end": "20261210",
-      "weekdays": "0001000",
-      "exceptions": {}
-    },
-    "212": {
+    "198": {
       "start": "20261218",
       "end": "20261218",
       "weekdays": "0000100",
       "exceptions": {}
     },
-    "213": {
+    "199": {
       "start": "20261217",
       "end": "20261217",
       "weekdays": "0001000",
       "exceptions": {}
     },
-    "215": {
+    "201": {
       "start": "20261219",
       "end": "20261219",
       "weekdays": "0000010",
       "exceptions": {}
     },
-    "293": {
+    "278": {
       "start": "20270920",
       "end": "20271001",
       "weekdays": "0000000",
@@ -202,13 +188,13 @@
         "20271001": 1
       }
     },
-    "313": {
-      "start": "20261208",
+    "297": {
+      "start": "20261209",
       "end": "20261212",
-      "weekdays": "0111110",
+      "weekdays": "0011110",
       "exceptions": {}
     },
-    "343": {
+    "327": {
       "start": "20261214",
       "end": "20271002",
       "weekdays": "1111110",
@@ -227,7 +213,7 @@
         "20270802": 2
       }
     },
-    "355": {
+    "339": {
       "start": "20270920",
       "end": "20271002",
       "weekdays": "0000000",
@@ -246,7 +232,7 @@
         "20271002": 1
       }
     },
-    "358": {
+    "342": {
       "start": "20261214",
       "end": "20270917",
       "weekdays": "1111100",
@@ -262,7 +248,7 @@
         "20270802": 2
       }
     },
-    "364": {
+    "348": {
       "start": "20261214",
       "end": "20270918",
       "weekdays": "1111110",
@@ -271,7 +257,7 @@
         "20261225": 2
       }
     },
-    "365": {
+    "349": {
       "start": "20261214",
       "end": "20271002",
       "weekdays": "1111110",
@@ -291,5 +277,5 @@
   },
   "validThrough": "20271002",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1796942814958
+  "checkedAt": 1797001700100
 }
