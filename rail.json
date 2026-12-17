@@ -2,11 +2,11 @@
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
   "retrievedAt": "2026-12-17",
-  "feedVersion": "5BC1EA44-8C7E-4CD3-A751-24EC728EFA68",
-  "feedStart": "20261215",
-  "feedEnd": "20271215",
-  "sourceLastModified": "Tue, 15 Dec 2026 23:23:42 GMT",
-  "sourceETag": "\"847e0c-662b472ec7b80\"",
+  "feedVersion": "31A11512-4854-4B4E-9648-81002AFBD4E4",
+  "feedStart": "20261217",
+  "feedEnd": "20271217",
+  "sourceLastModified": "Thu, 17 Dec 2026 12:28:31 GMT",
+  "sourceETag": "\"84874e-662d3877cf9c0\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
@@ -63,23 +63,15 @@
       {
         "departure": "24:01:00",
         "arrival": "24:48:00",
-        "serviceId": "73",
+        "serviceId": "75",
         "tripId": "6110_7127",
-        "destination": "",
-        "trainCode": "B230"
-      },
-      {
-        "departure": "24:01:00",
-        "arrival": "24:48:00",
-        "serviceId": "140",
-        "tripId": "6110_7128",
         "destination": "",
         "trainCode": "B230"
       },
       {
         "departure": "24:04:00",
         "arrival": "24:49:00",
-        "serviceId": "54",
+        "serviceId": "56",
         "tripId": "6110_7129",
         "destination": "",
         "trainCode": "B230"
@@ -87,22 +79,16 @@
     ]
   },
   "services": {
-    "54": {
+    "56": {
       "start": "20261219",
       "end": "20261219",
       "weekdays": "0000010",
       "exceptions": {}
     },
-    "73": {
+    "75": {
       "start": "20261218",
       "end": "20261218",
       "weekdays": "0000100",
-      "exceptions": {}
-    },
-    "140": {
-      "start": "20261217",
-      "end": "20261217",
-      "weekdays": "0001000",
       "exceptions": {}
     },
     "239": {
@@ -128,7 +114,7 @@
       }
     },
     "297": {
-      "start": "20261215",
+      "start": "20261216",
       "end": "20271009",
       "weekdays": "1111110",
       "exceptions": {
@@ -172,7 +158,7 @@
       }
     },
     "310": {
-      "start": "20261215",
+      "start": "20261216",
       "end": "20270917",
       "weekdays": "1111100",
       "exceptions": {
@@ -188,7 +174,7 @@
       }
     },
     "313": {
-      "start": "20261215",
+      "start": "20261216",
       "end": "20270918",
       "weekdays": "1111110",
       "exceptions": {
@@ -197,7 +183,7 @@
       }
     },
     "314": {
-      "start": "20261215",
+      "start": "20261216",
       "end": "20271009",
       "weekdays": "1111110",
       "exceptions": {
@@ -216,5 +202,5 @@
   },
   "validThrough": "20271009",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1797512843074
+  "checkedAt": 1797545186642
 }
