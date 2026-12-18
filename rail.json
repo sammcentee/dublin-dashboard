@@ -1,12 +1,12 @@
 {
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
-  "retrievedAt": "2026-12-17",
+  "retrievedAt": "2026-12-18",
   "feedVersion": "31A11512-4854-4B4E-9648-81002AFBD4E4",
   "feedStart": "20261217",
   "feedEnd": "20271217",
-  "sourceLastModified": "Thu, 17 Dec 2026 12:28:31 GMT",
-  "sourceETag": "\"84874e-662d3877cf9c0\"",
+  "sourceLastModified": "Thu, 17 Dec 2026 23:36:44 GMT",
+  "sourceETag": "\"839a95-662dcdd379b00\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
@@ -202,5 +202,5 @@
   },
   "validThrough": "20271009",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1797545186642
+  "checkedAt": 1797571520871
 }
