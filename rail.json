@@ -1,12 +1,12 @@
 {
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
-  "retrievedAt": "2026-12-18",
+  "retrievedAt": "2026-12-19",
   "feedVersion": "31A11512-4854-4B4E-9648-81002AFBD4E4",
   "feedStart": "20261217",
   "feedEnd": "20271217",
-  "sourceLastModified": "Thu, 17 Dec 2026 23:36:44 GMT",
-  "sourceETag": "\"839a95-662dcdd379b00\"",
+  "sourceLastModified": "Fri, 18 Dec 2026 23:35:59 GMT",
+  "sourceETag": "\"8450c8-662f0f86055c0\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
@@ -61,14 +61,6 @@
         "trainCode": "D419"
       },
       {
-        "departure": "24:01:00",
-        "arrival": "24:48:00",
-        "serviceId": "75",
-        "tripId": "6110_7127",
-        "destination": "",
-        "trainCode": "B230"
-      },
-      {
         "departure": "24:04:00",
         "arrival": "24:49:00",
         "serviceId": "56",
@@ -83,12 +75,6 @@
       "start": "20261219",
       "end": "20261219",
       "weekdays": "0000010",
-      "exceptions": {}
-    },
-    "75": {
-      "start": "20261218",
-      "end": "20261218",
-      "weekdays": "0000100",
       "exceptions": {}
     },
     "239": {
@@ -202,5 +188,5 @@
   },
   "validThrough": "20271009",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1797631182236
+  "checkedAt": 1797657274930
 }
