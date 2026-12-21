@@ -1,19 +1,19 @@
 {
   "source": "https://www.transportforireland.ie/transitData/Data/GTFS_Irish_Rail.zip",
   "sourceInfoUrl": "https://www.transportforireland.ie/transitData/PT_Data.html",
-  "retrievedAt": "2026-12-20",
-  "feedVersion": "1543CAA2-7498-4198-B5B2-409DEEA37A0C",
-  "feedStart": "20261219",
-  "feedEnd": "20271219",
-  "sourceLastModified": "Sat, 19 Dec 2026 23:26:17 GMT",
-  "sourceETag": "\"833f8e-66304f3871840\"",
+  "retrievedAt": "2026-12-21",
+  "feedVersion": "1D008A15-2CA2-4F72-BE48-D2D0EBFDDF1F",
+  "feedStart": "20261220",
+  "feedEnd": "20271220",
+  "sourceLastModified": "Sun, 20 Dec 2026 23:15:50 GMT",
+  "sourceETag": "\"82ce40-66318ebff3580\"",
   "timezone": "Europe/Dublin",
   "routes": {
     "sallinsHeuston": [
       {
         "departure": "22:10:00",
         "arrival": "22:43:00",
-        "serviceId": "265",
+        "serviceId": "264",
         "tripId": "6110_6942",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -21,7 +21,7 @@
       {
         "departure": "22:10:00",
         "arrival": "22:43:00",
-        "serviceId": "259",
+        "serviceId": "258",
         "tripId": "6110_6943",
         "destination": "Dublin Heuston",
         "trainCode": "P227"
@@ -29,7 +29,7 @@
       {
         "departure": "22:29:00",
         "arrival": "22:52:00",
-        "serviceId": "249",
+        "serviceId": "248",
         "tripId": "6110_7561",
         "destination": "Dublin Heuston",
         "trainCode": "A531"
@@ -37,7 +37,7 @@
       {
         "departure": "23:09:00",
         "arrival": "23:42:00",
-        "serviceId": "266",
+        "serviceId": "265",
         "tripId": "6110_6952",
         "destination": "",
         "trainCode": "P229"
@@ -47,7 +47,7 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "262",
+        "serviceId": "261",
         "tripId": "6110_7075",
         "destination": "Newbridge",
         "trainCode": "D419"
@@ -55,7 +55,7 @@
       {
         "departure": "18:32:00",
         "arrival": "19:23:00",
-        "serviceId": "192",
+        "serviceId": "191",
         "tripId": "6110_7076",
         "destination": "Newbridge",
         "trainCode": "D419"
@@ -63,7 +63,7 @@
     ]
   },
   "services": {
-    "192": {
+    "191": {
       "start": "20270920",
       "end": "20271008",
       "weekdays": "0000000",
@@ -85,8 +85,8 @@
         "20271008": 1
       }
     },
-    "249": {
-      "start": "20261218",
+    "248": {
+      "start": "20261219",
       "end": "20271009",
       "weekdays": "1111110",
       "exceptions": {
@@ -104,7 +104,7 @@
         "20270802": 2
       }
     },
-    "259": {
+    "258": {
       "start": "20270920",
       "end": "20271009",
       "weekdays": "0000000",
@@ -129,8 +129,8 @@
         "20271009": 1
       }
     },
-    "262": {
-      "start": "20261218",
+    "261": {
+      "start": "20261221",
       "end": "20270917",
       "weekdays": "1111100",
       "exceptions": {
@@ -145,8 +145,8 @@
         "20270802": 2
       }
     },
-    "265": {
-      "start": "20261218",
+    "264": {
+      "start": "20261219",
       "end": "20270918",
       "weekdays": "1111110",
       "exceptions": {
@@ -154,8 +154,8 @@
         "20261225": 2
       }
     },
-    "266": {
-      "start": "20261218",
+    "265": {
+      "start": "20261219",
       "end": "20271009",
       "weekdays": "1111110",
       "exceptions": {
@@ -174,5 +174,5 @@
   },
   "validThrough": "20271009",
   "attribution": "Timetable data: National Transport Authority, CC BY 4.0. Timetable snapshot; not a live service guarantee.",
-  "checkedAt": 1797802663926
+  "checkedAt": 1797831723279
 }
